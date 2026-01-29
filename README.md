@@ -8,6 +8,6 @@ Features:
 
 Requirements
 - Flutter version: 3.0 and above (or your version)
-- Android version: 10 and above
+- Android version: 13 and above
 - Internet connection: Required for [any API/data fetching features]
 - Note: Some features may not work properly on devices running Android 9 or lower
